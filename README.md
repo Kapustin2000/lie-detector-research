@@ -8,21 +8,22 @@
 AI-продукт в области детекции лжи, какой именно, для какого рынка и из чего
 его собирать.
 
-**Статус:** исследование в работе. Разделы ниже появляются по мере готовности;
-раздел без ссылки ещё не написан.
+**Статус:** исследование в работе. Заметки двух проходов готовы; итоговый отчёт
+и сводка по гипотезам в работе.
 
 ### Что здесь лежит
 
-| Раздел | Содержание | Где |
-|---|---|---|
-| Итоговый отчёт | Сводные выводы и рекомендации | `reports/` |
-| Наука и точность методов | Полиграф, голос, айтрекинг, нейрометоды, вербальные методы | `research_notes/` |
-| AI/ML в детекции лжи | Алгоритмы подсчёта полиграмм, датасеты, мультимодальные модели | `research_notes/` |
-| Право и этика | Украина, EU AI Act, GDPR, США, другие юрисдикции | `research_notes/` |
-| Техническая сборка | Приборы, форматы данных, датчики, модели, валидация | `research_notes/` |
-| Продукты и конкуренты | Разбор вендоров и продуктов | `research/codex/` |
-| Рынок | Размер, сегменты, цены, Украина и Восточная Европа | `research/codex/` |
-| Бизнес-модели | Как зарабатывают конкуренты, каналы продаж | `research/codex/` |
+| Раздел | Файлы |
+|---|---|
+| Итоговый отчёт | `reports/` — в работе |
+| Наука и точность методов | [первый проход](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BD%D0%B0%D1%83%D0%BA%D0%B0_%D0%B8_%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%B2.md), [сверка с первоисточниками](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B42_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8_%D0%B8_%D1%80%D1%83%D1%81_%D1%83%D0%BA%D1%80_%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0.md), [смежные и новые методы](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B42_%D1%81%D0%BC%D0%B5%D0%B6%D0%BD%D1%8B%D0%B5_%D0%B8_%D0%BD%D0%BE%D0%B2%D1%8B%D0%B5_%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B.md) |
+| AI/ML в детекции лжи | [алгоритмы, датасеты, модели](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/ai_ml_%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%BB%D0%B6%D0%B8.md) |
+| Право и этика | [Украина, ЕС, США](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%B0%D0%B2%D0%BE_%D0%B8_%D1%8D%D1%82%D0%B8%D0%BA%D0%B0.md), [права на данные и экспортные рынки](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B42_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5_%D0%B8_%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%BD%D1%8B%D0%B5_%D1%80%D1%8B%D0%BD%D0%BA%D0%B8.md) |
+| Техническая сборка | [приборы, форматы, датчики, валидация](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B0.md) |
+| Потребности полиграфологов | [рабочий процесс и боли](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B42_%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81_%D0%B8_%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BD%D0%BE%D1%81%D1%82%D0%B8_%D0%BF%D0%BE%D0%BB%D0%B8%D0%B3%D1%80%D0%B0%D1%84%D0%BE%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2.md) |
+| Продукты и конкуренты | [полиграфы и ПО](research/codex/A1-polygraphs.md), [альтернативные методы](research/codex/A2-alternatives.md), [Украина](research/codex/A3-ukraine.md) |
+| Рынок | [размер и сегменты](research/codex/B-market.md), [закупки Prozorro](research/codex/B2-prozorro.md) |
+| Продуктовые гипотезы | [`research/codex/E-ideas/`](research/codex/E-ideas/) — по файлу на гипотезу |
 
 ### Как читать
 
@@ -47,21 +48,22 @@ Research for a practicing polygraph examiner in Ukraine: whether to build an
 AI product in deception detection, which one, for which market, and what to
 build it from.
 
-**Status:** research in progress. The sections below appear as they are
-completed; a section without a link has not been written yet.
+**Status:** research in progress. Notes from both research passes are
+ready; the final report and the hypothesis summary are in progress.
 
 ### What is here
 
-| Section | Contents | Location |
-|---|---|---|
-| Final report | Consolidated findings and recommendations | `reports/` |
-| Science and accuracy of methods | Polygraph, voice, eye tracking, neuro methods, verbal methods | `research_notes/` |
-| AI/ML in deception detection | Polygraph scoring algorithms, datasets, multimodal models | `research_notes/` |
-| Law and ethics | Ukraine, EU AI Act, GDPR, USA, other jurisdictions | `research_notes/` |
-| Technical build | Instruments, data formats, sensors, models, validation | `research_notes/` |
-| Products and competitors | Vendor and product reviews | `research/codex/` |
-| Market | Size, segments, prices, Ukraine and Eastern Europe | `research/codex/` |
-| Business models | How competitors earn, sales channels | `research/codex/` |
+| Section | Files (in Russian) |
+|---|---|
+| Final report | `reports/` — in progress |
+| Science and accuracy of methods | [first pass](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BD%D0%B0%D1%83%D0%BA%D0%B0_%D0%B8_%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%B2.md), [primary-source verification](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B42_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8_%D0%B8_%D1%80%D1%83%D1%81_%D1%83%D0%BA%D1%80_%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0.md), [adjacent and emerging methods](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B42_%D1%81%D0%BC%D0%B5%D0%B6%D0%BD%D1%8B%D0%B5_%D0%B8_%D0%BD%D0%BE%D0%B2%D1%8B%D0%B5_%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B.md) |
+| AI/ML in deception detection | [algorithms, datasets, models](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/ai_ml_%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%BB%D0%B6%D0%B8.md) |
+| Law and ethics | [Ukraine, EU, USA](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%B0%D0%B2%D0%BE_%D0%B8_%D1%8D%D1%82%D0%B8%D0%BA%D0%B0.md), [data rights and export markets](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B42_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5_%D0%B8_%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%BD%D1%8B%D0%B5_%D1%80%D1%8B%D0%BD%D0%BA%D0%B8.md) |
+| Technical build | [instruments, formats, sensors, validation](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B0.md) |
+| Examiners' needs | [workflow and pain points](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B42_%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81_%D0%B8_%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BD%D0%BE%D1%81%D1%82%D0%B8_%D0%BF%D0%BE%D0%BB%D0%B8%D0%B3%D1%80%D0%B0%D1%84%D0%BE%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2.md) |
+| Products and competitors | [polygraphs and software](research/codex/A1-polygraphs.md), [alternative methods](research/codex/A2-alternatives.md), [Ukraine](research/codex/A3-ukraine.md) |
+| Market | [size and segments](research/codex/B-market.md), [Prozorro procurement](research/codex/B2-prozorro.md) |
+| Product hypotheses | [`research/codex/E-ideas/`](research/codex/E-ideas/) — one file per hypothesis |
 
 ### How to read it
 
