@@ -1,4 +1,4 @@
-[← README](../../../README.md) · [Рынок](../B-market.md) · [Закупки](../B2-prozorro.md) · [Украинские конкуренты](../A3-ukraine.md)
+[← README](../../../README.ru.md) · [Рынок](../B-market.md) · [Закупки](../B2-prozorro.md) · [Украинские конкуренты](../A3-ukraine.md)
 
 # E. Какие продуктовые идеи проверять первыми
 

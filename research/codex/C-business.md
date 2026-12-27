@@ -1,4 +1,4 @@
-[← README](../../README.md) · [Рынок](B-market.md) · [Закупки приборов](B2-prozorro.md) · [14 гипотез](E-ideas/E-00-summary.md)
+[← README](../../README.ru.md) · [Рынок](B-market.md) · [Закупки приборов](B2-prozorro.md) · [14 гипотез](E-ideas/E-00-summary.md)
 
 # C. За что платят и как выйти на рынок
 
