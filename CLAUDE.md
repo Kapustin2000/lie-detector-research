@@ -1,4 +1,4 @@
-# CLAUDE.md — lie-detector
+# CLAUDE.md — lie-detector-research
 
 Thin runtime-specific bootstrap file. It contains no rules of its own.
 

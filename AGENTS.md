@@ -1,4 +1,4 @@
-# AGENTS.md — lie-detector
+# AGENTS.md — lie-detector-research
 
 Исследовательский репозиторий: рынок, продукты, наука, право и техническая
 реализуемость AI-решений в области детекции лжи для практикующего
@@ -35,3 +35,9 @@ corporate standards, referenced through [`.asrp/project.yaml`](.asrp/project.yam
    and run `git pull --rebase` before `git push`.
 7. This is research, not legal advice. Legal conclusions must be confirmed by
    a qualified lawyer before acting on them.
+8. This repository is intended to become public. Never commit personal data
+   of the client (name, contacts, website, prices, analysis of the practice).
+   Such material lives in `private/`, which is git-ignored. In committed
+   files the client is "a practicing polygraph examiner in Ukraine".
+9. Statements about competitors are facts with sources or explicitly
+   labelled assessments, never unverified accusations.

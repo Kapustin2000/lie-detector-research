@@ -1,4 +1,4 @@
-# lie-detector
+# lie-detector-research
 
 Русский / English
 
@@ -23,7 +23,6 @@ AI-продукт в области детекции лжи, какой имен
 | Продукты и конкуренты | Разбор вендоров и продуктов | `research/codex/` |
 | Рынок | Размер, сегменты, цены, Украина и Восточная Европа | `research/codex/` |
 | Бизнес-модели | Как зарабатывают конкуренты, каналы продаж | `research/codex/` |
-| Практика заказчика | Разбор сайта и услуг | [`research/codex/D-practice.md`](research/codex/D-practice.md) |
 
 ### Как читать
 
@@ -63,7 +62,6 @@ completed; a section without a link has not been written yet.
 | Products and competitors | Vendor and product reviews | `research/codex/` |
 | Market | Size, segments, prices, Ukraine and Eastern Europe | `research/codex/` |
 | Business models | How competitors earn, sales channels | `research/codex/` |
-| The client's practice | Review of the website and services | [`research/codex/D-practice.md`](research/codex/D-practice.md) |
 
 ### How to read it
 
