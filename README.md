@@ -9,7 +9,8 @@ AI-продукт в области детекции лжи, какой имен
 его собирать.
 
 **Статус:** исследование в работе. Заметки двух проходов и сводка по
-14 продуктовым гипотезам и итоговый отчёт готовы; английская версия отчёта в работе.
+14 продуктовым гипотезам и итоговый отчёт готовы. Отчёт на русском;
+английская версия пока не написана.
 
 ### Что здесь лежит
 
@@ -50,13 +51,14 @@ AI product in deception detection, which one, for which market, and what to
 build it from.
 
 **Status:** research in progress. Notes from both research passes and the
-summary of 14 product hypotheses are and the final report are ready; the English version of the report is in progress.
+summary of 14 product hypotheses and the final report are ready. The report
+is in Russian; an English version has not been written yet.
 
 ### What is here
 
 | Section | Files (in Russian) |
 |---|---|
-| Final report | [An examiner needs an assistant, not an AI lie detector](reports/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82.md) (in Russian; English version pending) |
+| Final report | [An examiner needs an assistant, not an AI lie detector](reports/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82.md) (in Russian) |
 | Science and accuracy of methods | [first pass](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BD%D0%B0%D1%83%D0%BA%D0%B0_%D0%B8_%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%B2.md), [primary-source verification](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B42_%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8_%D0%B8_%D1%80%D1%83%D1%81_%D1%83%D0%BA%D1%80_%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0.md), [adjacent and emerging methods](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B42_%D1%81%D0%BC%D0%B5%D0%B6%D0%BD%D1%8B%D0%B5_%D0%B8_%D0%BD%D0%BE%D0%B2%D1%8B%D0%B5_%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B.md) |
 | AI/ML in deception detection | [algorithms, datasets, models](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/ai_ml_%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_%D0%BB%D0%B6%D0%B8.md) |
 | Law and ethics | [Ukraine: institutions and practice](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B42_%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_%D0%B8%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%D1%8B_%D0%B8_%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0.md), [Ukraine, EU, USA](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%B0%D0%B2%D0%BE_%D0%B8_%D1%8D%D1%82%D0%B8%D0%BA%D0%B0.md), [data rights and export markets](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B42_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5_%D0%B8_%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%BD%D1%8B%D0%B5_%D1%80%D1%8B%D0%BD%D0%BA%D0%B8.md) |
