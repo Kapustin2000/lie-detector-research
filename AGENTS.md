@@ -1,0 +1,37 @@
+# AGENTS.md — lie-detector
+
+Исследовательский репозиторий: рынок, продукты, наука, право и техническая
+реализуемость AI-решений в области детекции лжи для практикующего
+полиграфолога в Украине.
+
+Research repository: market, products, science, law and technical feasibility
+of AI solutions in deception detection for a practicing polygraph examiner in
+Ukraine.
+
+## Rules
+
+Repository rules are not restated here. This repository follows the ASRP
+corporate standards, referenced through [`.asrp/project.yaml`](.asrp/project.yaml):
+
+- Repository standard: `ASRP_Agents_Hierarchy/docs/standards/ASRP_REPOSITORY_STANDARD.md`
+- Bilingual documentation: `ASRP_Agents_Hierarchy/docs/style/BILINGUAL_STANDARD.md`
+- Agent integration: `ASRP_Agents_Hierarchy/docs/standards/ASRP_AGENT_INTEGRATION_STANDARD.md`
+
+## Project-specific conventions
+
+1. Every factual claim carries provenance: source URL and retrieval date.
+2. Use `UNKNOWN` or `NOT VERIFIED` instead of guessing. Vendor claims are
+   labelled as vendor claims, never as confirmed facts.
+3. Every documentation page except the root README links back to
+   [`README.md`](README.md) at the top.
+4. Working notes are in Russian. The root README and the final report follow
+   the bilingual standard (full Russian section, then full English section).
+5. Ownership of directories, to avoid edit conflicts between agents:
+   - `research/codex/` — Codex (products, market, business models).
+   - `research_notes/` and `reports/` — Claude (science, AI/ML, law,
+     technical build, final synthesis).
+   - `README.md`, `AGENTS.md`, `CLAUDE.md`, `.asrp/` — Claude.
+6. Commit only your own directories (`git add <dir>`, never `git add -A`),
+   and run `git pull --rebase` before `git push`.
+7. This is research, not legal advice. Legal conclusions must be confirmed by
+   a qualified lawyer before acting on them.
