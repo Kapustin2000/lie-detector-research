@@ -23,7 +23,7 @@ AI-продукт в области детекции лжи, какой имен
 | Потребности полиграфологов | [рабочий процесс и боли](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B42_%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81_%D0%B8_%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BD%D0%BE%D1%81%D1%82%D0%B8_%D0%BF%D0%BE%D0%BB%D0%B8%D0%B3%D1%80%D0%B0%D1%84%D0%BE%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2.md) |
 | Продукты и конкуренты | [полиграфы и ПО](research/codex/A1-polygraphs.md), [альтернативные методы](research/codex/A2-alternatives.md), [Украина](research/codex/A3-ukraine.md) |
 | Рынок | [размер и сегменты](research/codex/B-market.md), [закупки Prozorro](research/codex/B2-prozorro.md) |
-| Продуктовые гипотезы | [`research/codex/E-ideas/`](research/codex/E-ideas/) — по файлу на гипотезу |
+| Продуктовые гипотезы | [сводка и рейтинг 14 гипотез](research/codex/E-ideas/E-00-summary.md), [файлы по гипотезам](research/codex/E-ideas/) |
 
 ### Как читать
 
@@ -63,7 +63,7 @@ ready; the final report and the hypothesis summary are in progress.
 | Examiners' needs | [workflow and pain points](research_notes/AI%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%20%D0%BB%D0%B6%D0%B8%20%D1%80%D1%8B%D0%BD%D0%BE%D0%BA%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B42_%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81_%D0%B8_%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BD%D0%BE%D1%81%D1%82%D0%B8_%D0%BF%D0%BE%D0%BB%D0%B8%D0%B3%D1%80%D0%B0%D1%84%D0%BE%D0%BB%D0%BE%D0%B3%D0%BE%D0%B2.md) |
 | Products and competitors | [polygraphs and software](research/codex/A1-polygraphs.md), [alternative methods](research/codex/A2-alternatives.md), [Ukraine](research/codex/A3-ukraine.md) |
 | Market | [size and segments](research/codex/B-market.md), [Prozorro procurement](research/codex/B2-prozorro.md) |
-| Product hypotheses | [`research/codex/E-ideas/`](research/codex/E-ideas/) — one file per hypothesis |
+| Product hypotheses | [summary and ranking of 14 hypotheses](research/codex/E-ideas/E-00-summary.md), [one file per hypothesis](research/codex/E-ideas/) |
 
 ### How to read it
 
