@@ -4,6 +4,8 @@
 
 ## РУССКАЯ ВЕРСИЯ
 
+<img src="assets/banner.ru.svg" alt="lie-detector-research: полиграфологу нужен ассистент, а не AI-детектор лжи" width="100%">
+
 Исследование для практикующего полиграфолога в Одессе: стоит ли делать
 AI-продукт в области детекции лжи, какой именно, для какого рынка и из чего
 его собирать.
@@ -55,6 +57,8 @@ AI-продукт в области детекции лжи, какой имен
 
 ### Рейтинг идей и очередность пилотов — разные вещи
 
+<img src="assets/ranking-vs-order.ru.svg" alt="Схема: рейтинг самостоятельных идей (H01, H08, H14) и очередность разработки (H01, H08, модуль качества записи); H14 — резервный рынок" width="100%">
+
 **Рейтинг** отвечает на вопрос «какая самостоятельная идея сильнее».
 **Очередность** отвечает на вопрос «что строить первым», и в ней есть шаг,
 который в рейтинге не стоит на третьем месте.
@@ -91,6 +95,8 @@ H14 остаётся резервным рынком для ядра H01 и пр
 ([H12](research/codex/E-ideas/H12.md)), учётную систему для ведомств ([H07](research/codex/E-ideas/H07.md)).
 
 ### План проверки на 2–4 недели
+
+<img src="assets/validation-plan.ru.svg" alt="Схема: план проверки по четырём неделям и критерии продолжения; все данные повторены в таблице ниже" width="100%">
 
 План не выполнялся. Результат за этот срок не гарантирован: один только
 прототип ассистента оценивается в 2–6 недель.
@@ -160,6 +166,8 @@ H14 остаётся резервным рынком для ядра H01 и пр
 
 ## ENGLISH VERSION
 
+<img src="assets/banner.en.svg" alt="lie-detector-research: a polygraph examiner needs an assistant, not an AI lie detector" width="100%">
+
 Research for a practicing polygraph examiner in Odesa: whether to build an AI
 product in deception detection, which one, for which market, and what to
 build it from.
@@ -211,6 +219,8 @@ the report.
 
 ### The ranking of ideas and the order of pilots are different things
 
+<img src="assets/ranking-vs-order.en.svg" alt="Diagram: ranking of standalone ideas (H01, H08, H14) and order of development (H01, H08, recording quality module); H14 is a reserve market" width="100%">
+
 The **ranking** answers "which standalone idea is stronger". The **order**
 answers "what to build first", and it contains a step that is not third in
 the ranking.
@@ -248,6 +258,8 @@ information test ([H11](research/codex/E-ideas/H11.md)), a new instrument ([H12]
 record-keeping system for state bodies ([H07](research/codex/E-ideas/H07.md)).
 
 ### Validation plan for 2–4 weeks
+
+<img src="assets/validation-plan.en.svg" alt="Diagram: the four-week validation plan and the criteria for continuing; all data is repeated in the table below" width="100%">
 
 The plan has not been carried out. A result within this period is not
 guaranteed: the assistant prototype alone is estimated at 2–6 weeks.
